@@ -1,0 +1,84 @@
+# Process to Diagram
+
+[![CI](https://github.com/KellerAI/process-to-diagram/actions/workflows/ci.yml/badge.svg)](https://github.com/KellerAI/process-to-diagram/actions/workflows/ci.yml)
+
+Paste a process, get a clean editorial diagram.
+
+```text
+You:   Customer signs up, we verify email, then a human approves large accounts.
+Agent: Decided: swimlane, left to right, accent on the approval step. Three lanes: Customer, System, Reviewer.
+       Wrote diagram.html (self-contained, inline SVG, 7 nodes). Checked: labels fit, contrast above 4.5 to 1, text at least 12 px.
+       Not checked: whether this is the right approval rule for your business.
+       Want a PNG? I need a headless browser for that; none found here, so I can only give you the HTML.
+```
+
+Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
+
+Turns a pasted process, architecture or data story into a self-contained HTML diagram with inline SVG, with SVG or PNG export on request. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 2 skills.
+
+## Install
+
+Hermes Agent:
+
+```bash
+hermes plugins install KellerAI/process-to-diagram --ref <release-sha> --no-enable
+hermes plugins enable process-to-diagram
+```
+
+Portable packages stay disabled until you enable them. Once enabled, the skills appear as `process-to-diagram:get-started` and `process-to-diagram:make-diagram`.
+
+OpenAI Codex or the ChatGPT desktop app: this repository ships a marketplace file at `.agents/plugins/marketplace.json`. Add the repository as a plugin marketplace and install `process-to-diagram`.
+
+## Skills
+
+| Skill | Use it when |
+|---|---|
+| `get-started` | You have just enabled the plugin. It asks what you diagram, where it is used and which look you want, then makes a first diagram. |
+| `make-diagram` | You paste a process, architecture or data story, or a Mermaid, draw.io, Excalidraw or PlantUML file, and want a clean diagram. |
+
+## What it needs
+
+- Nothing for the HTML and SVG output.
+- PNG or SVG export needs a headless browser or converter on the computer. The plugin checks first and says so if none is available.
+
+
+## What it does not do
+
+- It does not post, share, publish or send a diagram.
+- It does not invent metrics, quotes, names or steps, and does not use brand colors or logos you did not supply.
+- It does not check that your process is correct.
+
+## Disclosure
+
+- Writes diagram files to the location you choose. The plugin ships no scripts; any converter it uses is one already on your computer, and it asks first.
+- No network calls of its own and no telemetry.
+- Model calls are your host's own; the plugin adds none.
+- Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Honest limits
+
+- Layout is composed by the model, not a layout engine, so dense graphs may need a manual nudge or a split into two diagrams.
+- PNG and SVG export depend on tools on your computer.
+- The diagram shows only what you described.
+- The approval rule is an instruction to the model, not an enforced lock. Your host's approval settings are what actually block an unapproved action.
+
+## Measured evaluation
+
+No measured results yet. `evals/cases.md` lists the scenarios each release is scored on. Results, including failures, are published here per release.
+
+## Development
+
+```bash
+python -m unittest discover -s tests -v
+python scripts/check_plugin.py
+```
+
+Standard library only; no install needed. See `AGENTS.md`.
+
+## License and credit
+
+Apache-2.0. See `LICENSE` and `NOTICE`.
+
+Built by KellerAI (https://kellerai.io). KellerAI on X: [@KellerAI_KAI](https://x.com/kellerai_kai) · Jonathan Bowe, Co-Founder & COO, on X: [@KellerAI_COO](https://x.com/KellerAI_COO) · LinkedIn: https://www.linkedin.com/in/jonathan-bowe-kellerai
+
+KellerAI is not affiliated with or endorsed by Nous Research, xAI or OpenAI.

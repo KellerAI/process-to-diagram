@@ -1,0 +1,20 @@
+{
+  "name": "kellerai-process-to-diagram",
+  "interface": {
+    "displayName": "KellerAI: Process to Diagram"
+  },
+  "plugins": [
+    {
+      "name": "process-to-diagram",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

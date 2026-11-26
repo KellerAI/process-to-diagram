@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "process-to-diagram",
+  "version": "0.1.0",
+  "description": "Paste a process, get a clean editorial diagram. Turns a pasted process, architecture or data story into a self-contained HTML diagram with inline SVG, with SVG or PNG export on request. Skills only; no tools, hooks, scripts or telemetry.",
+  "author": {
+    "name": "KellerAI",
+    "url": "https://kellerai.io"
+  },
+  "homepage": "https://kellerai.io",
+  "repository": "https://github.com/KellerAI/process-to-diagram",
+  "license": "Apache-2.0",
+  "keywords": [
+    "diagrams",
+    "svg",
+    "mermaid",
+    "architecture",
+    "documentation"
+  ]
+}
