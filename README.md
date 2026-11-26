@@ -23,7 +23,7 @@ Install lines pin the release payload commit. It holds every file the plugin loa
 Hermes Agent:
 
 ```bash
-hermes plugins install KellerAI/process-to-diagram --ref <release-sha> --no-enable
+hermes plugins install KellerAI/process-to-diagram --ref 85cc3498efbd64d48e6ed8e42f05c9f651a80be8 --no-enable
 hermes plugins enable process-to-diagram
 ```
 
@@ -32,7 +32,7 @@ Portable packages stay disabled until you enable them, and enabling takes effect
 OpenAI Codex:
 
 ```bash
-codex plugin marketplace add KellerAI/process-to-diagram --ref <release-sha>
+codex plugin marketplace add KellerAI/process-to-diagram --ref 85cc3498efbd64d48e6ed8e42f05c9f651a80be8
 codex plugin add process-to-diagram@kellerai-process-to-diagram
 ```
 
