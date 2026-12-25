@@ -14,7 +14,7 @@ Agent: Decided: swimlane, left to right, accent on the approval step. Three lane
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Turns a pasted process, architecture or data story into a self-contained HTML diagram with inline SVG, with SVG or PNG export on request. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 2 skills.
+Turns a pasted process, architecture or data story into a self-contained HTML diagram with inline SVG, with SVG or PNG export on request. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: a root `plugin.json` and two skills.
 
 ## Install
 
@@ -65,6 +65,13 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - No network calls of its own and no telemetry.
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Privacy, Support, and Claude Directory
+
+This skills-only plugin complies with Section 1.E of the [Anthropic Software Directory Policy](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy). It runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data.
+
+- Support: https://kellerai.io/contact
+- Privacy Policy: https://kellerai.io/privacy
 
 ## Honest limits
 

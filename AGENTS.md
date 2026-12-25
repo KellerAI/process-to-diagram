@@ -6,7 +6,8 @@
 
 ## Repo layout
 
-- `plugin.json` - Agent Plugins 1.0 manifest (the only manifest; no per-host overlay yet)
+- `plugin.json` - Agent Plugins 1.0 manifest
+- `.claude-plugin/plugin.json` - Claude Directory manifest
 - `skills/get-started/SKILL.md`, `skills/make-diagram/SKILL.md` - the plugin's skills
 - `.agents/plugins/marketplace.json` - Codex and ChatGPT desktop marketplace entry
 - `scripts/check_plugin.py` - manifest, skill, outcome-sentence and public-hygiene checks
