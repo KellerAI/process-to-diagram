@@ -1,0 +1,20 @@
+{
+  "name": "process-to-diagram",
+  "version": "0.1.0",
+  "description": "Convert process notes, workflows, and architectures into clean, verified Mermaid diagrams.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/process-to-diagram",
+  "repository": "https://github.com/KellerAI/process-to-diagram",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mermaid",
+    "diagrams",
+    "architecture",
+    "workflow",
+    "skills"
+  ]
+}
